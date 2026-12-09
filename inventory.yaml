@@ -1,0 +1,92 @@
+
+ospf_process: 1
+
+routers:
+
+  R1:
+    console_port: 5000
+    router_id: 1.1.1.1
+    interfaces:
+      - {name: FastEthernet0/0, ip: 10.0.12.1, mask: 255.255.255.0, area: 0}
+      - {name: FastEthernet1/0, ip: 10.0.13.1, mask: 255.255.255.0, area: 0}
+      - {name: Loopback0, ip: 1.1.1.1, mask: 255.255.255.255, area: 0}
+
+  R2:
+    console_port: 5001
+    router_id: 2.2.2.2
+    interfaces:
+      - {name: FastEthernet0/0, ip: 10.0.12.2, mask: 255.255.255.0, area: 0}
+      - {name: FastEthernet1/0, ip: 10.0.23.2, mask: 255.255.255.0, area: 0}
+      - {name: FastEthernet2/0, ip: 10.0.24.2, mask: 255.255.255.0, area: 0}
+      - {name: Ethernet3/0, ip: 10.0.25.2, mask: 255.255.255.0, area: 10}
+      - {name: Ethernet3/1, ip: 10.0.26.2, mask: 255.255.255.0, area: 10}
+      - {name: Loopback0, ip: 2.2.2.2, mask: 255.255.255.255, area: 0}
+
+  R3:
+    console_port: 5002
+    router_id: 3.3.3.3
+    interfaces:
+      - {name: FastEthernet0/0, ip: 10.0.23.3, mask: 255.255.255.0, area: 0}
+      - {name: FastEthernet1/0, ip: 10.0.13.3, mask: 255.255.255.0, area: 0}
+      - {name: FastEthernet2/0, ip: 10.0.34.3, mask: 255.255.255.0, area: 0}
+      - {name: Ethernet3/0, ip: 10.0.39.3, mask: 255.255.255.0, area: 30}
+      - {name: Ethernet3/1, ip: 10.0.110.3, mask: 255.255.255.0, area: 30}
+      - {name: Loopback0, ip: 3.3.3.3, mask: 255.255.255.255, area: 0}
+
+  R4:
+    console_port: 5003
+    router_id: 4.4.4.4
+    interfaces:
+      - {name: FastEthernet0/0, ip: 10.0.34.4, mask: 255.255.255.0, area: 0}
+      - {name: FastEthernet1/0, ip: 10.0.24.4, mask: 255.255.255.0, area: 0}
+      - {name: FastEthernet2/0, ip: 10.0.47.4, mask: 255.255.255.0, area: 20}
+      - {name: FastEthernet3/0, ip: 10.0.48.4, mask: 255.255.255.0, area: 20}
+      - {name: Loopback0, ip: 4.4.4.4, mask: 255.255.255.255, area: 0}
+
+  R5:
+    console_port: 5004
+    router_id: 5.5.5.5
+    interfaces:
+      - {name: FastEthernet0/0, ip: 10.0.25.5, mask: 255.255.255.0, area: 10}
+      - {name: FastEthernet1/0, ip: 10.0.56.5, mask: 255.255.255.0, area: 10}
+      - {name: Loopback0, ip: 5.5.5.5, mask: 255.255.255.255, area: 10}
+
+  R6:
+    console_port: 5005
+    router_id: 6.6.6.6
+    interfaces:
+      - {name: FastEthernet0/0, ip: 10.0.26.6, mask: 255.255.255.0, area: 10}
+      - {name: FastEthernet1/0, ip: 10.0.56.6, mask: 255.255.255.0, area: 10}
+      - {name: Loopback0, ip: 6.6.6.6, mask: 255.255.255.255, area: 10}
+
+  R7:
+    console_port: 5006
+    router_id: 7.7.7.7
+    interfaces:
+      - {name: FastEthernet0/0, ip: 10.0.47.7, mask: 255.255.255.0, area: 20}
+      - {name: FastEthernet1/0, ip: 10.0.78.7, mask: 255.255.255.0, area: 20}
+      - {name: Loopback0, ip: 7.7.7.7, mask: 255.255.255.255, area: 20}
+
+  R8:
+    console_port: 5007
+    router_id: 8.8.8.8
+    interfaces:
+      - {name: FastEthernet0/0, ip: 10.0.48.8, mask: 255.255.255.0, area: 20}
+      - {name: FastEthernet1/0, ip: 10.0.78.8, mask: 255.255.255.0, area: 20}
+      - {name: Loopback0, ip: 8.8.8.8, mask: 255.255.255.255, area: 20}
+
+  R9:
+    console_port: 5008
+    router_id: 9.9.9.9
+    interfaces:
+      - {name: FastEthernet0/0, ip: 10.0.39.9, mask: 255.255.255.0, area: 30}
+      - {name: FastEthernet1/0, ip: 10.0.91.9, mask: 255.255.255.0, area: 30}
+      - {name: Loopback0, ip: 9.9.9.9, mask: 255.255.255.255, area: 30}
+
+  R10:
+    console_port: 5009
+    router_id: 10.10.10.10
+    interfaces:
+      - {name: FastEthernet0/0, ip: 10.0.110.10, mask: 255.255.255.0, area: 30}
+      - {name: FastEthernet1/0, ip: 10.0.91.10, mask: 255.255.255.0, area: 30}
+      - {name: Loopback0, ip: 10.10.10.10, mask: 255.255.255.255, area: 30}

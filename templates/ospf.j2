@@ -1,0 +1,6 @@
+
+router ospf {{ ospf_process }}
+ router-id {{ router.router_id }}
+{% for n in router.networks %}
+ network {{ n.network }} {{ n.wildcard }} area {{ n.area }}
+{% endfor %}
