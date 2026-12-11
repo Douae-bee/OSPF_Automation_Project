@@ -12,9 +12,9 @@ from netmiko import ConnectHandler
 # ==============================
 
 DRY_RUN = True
-RESET_OSPF_FIRST = FalseONLY = []          # e.g. ["R3", "R8"] to redo only these; [] = all routers
-ATTEMPTS = 3       # tries per router before giving up
-
+RESET_OSPF_FIRST = False
+ONLY = []          
+ATTEMPTS = 3       
 USERNAME = os.getenv("OSPF_USERNAME", "")
 PASSWORD = os.getenv("OSPF_PASSWORD", "")
 BASE_DIR = Path(__file__).resolve().parent
