@@ -1,6 +1,10 @@
-
 router ospf {{ ospf_process }}
  router-id {{ router.router_id }}
 {% for n in router.networks %}
  network {{ n.network }} {{ n.wildcard }} area {{ n.area }}
+{% endfor %}
+{% for interface in router.interfaces %}
+{% if interface.passive | default(false) or interface.name == "Loopback0" %}
+ passive-interface {{ interface.name }}
+{% endif %}
 {% endfor %}
