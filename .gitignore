@@ -1,0 +1,12 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+known_hosts*
+backups/
+logs/
+*.log
+*.pem
+*.key
+.gns3_perms
